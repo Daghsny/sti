@@ -14,7 +14,8 @@ const coursesData =
         thumbnail: "https://logos-world.net/wp-content/uploads/2020/12/Discord-Symbol.png "
     },
     
-     // ******** TD  ********
+    
+      // ******** BD  ********
   {
         id: 2,
         title: "Base de Données",
@@ -28,6 +29,7 @@ const coursesData =
         pdfUrl: "https://daghsny.github.io/sti/assets/Cours/08_BD_SQL.pdf",
         thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-tH4_jZqtjJHCkR_0vjg0gMqoQcOcGdarRV7cyQ5Ag&s=10"
     },
+      // ******** TD  ********
      {
         id: 3,
         title: "TP BD Part 02",
@@ -43,7 +45,7 @@ const coursesData =
     },
      {
         id: 4,
-        title: "TP BD",
+        title: "TP BD Part 01",
         category: "TP",
         icon: "ph-code",
         colorClass: "card-green",
@@ -54,20 +56,8 @@ const coursesData =
         pdfUrl: "https://daghsny.github.io/sti/assets/TD/SQL_LDD_LMD.pdf",
         thumbnail: "https://www.dimo-crm.fr/wp-content/uploads/logiciel-gestion-base-donnees-clients.jpg"
     },
- // ******** BD  ********
- {
-        id: 5,
-        title: "Base de Données",
-        category: "Cours",
-        icon: "ph-book-open",
-        colorClass: "card-orange",
-        rating: "Cours",
-        students: "6,726 students",
-        type: "Course",
-        dateAdded: "2026-11-11",
-        pdfUrl: "https://daghsny.github.io/sti/assets/Cours/BDR_Part01.pdf",
-        thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-tH4_jZqtjJHCkR_0vjg0gMqoQcOcGdarRV7cyQ5Ag&s=10"
-    },
+
+ 
 // ******** assets ************
     {
         id: 6,
