@@ -1,7 +1,7 @@
 const coursesData = 
 [// ******** DISCORD  ********
      {
-        id: 7,
+        id: 1,
         title: "Discord",
         category: "Repository",
         icon: "ph-hard-drives",
@@ -16,7 +16,7 @@ const coursesData =
     
      // ******** TD  ********
   {
-        id: 9,
+        id: 2,
         title: "Base de Données",
         category: "Cours",
         icon: "ph-book-open",
@@ -29,7 +29,7 @@ const coursesData =
         thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-tH4_jZqtjJHCkR_0vjg0gMqoQcOcGdarRV7cyQ5Ag&s=10"
     },
      {
-        id: 10,
+        id: 3,
         title: "TP BD Part 02",
         category: "TP",
         icon: "ph-code",
@@ -42,7 +42,7 @@ const coursesData =
         thumbnail: "https://www.dimo-crm.fr/wp-content/uploads/logiciel-gestion-base-donnees-clients.jpg"
     },
      {
-        id: 5,
+        id: 4,
         title: "TP BD",
         category: "TP",
         icon: "ph-code",
@@ -56,7 +56,7 @@ const coursesData =
     },
  // ******** BD  ********
  {
-        id: 8,
+        id: 5,
         title: "Base de Données",
         category: "Cours",
         icon: "ph-book-open",
@@ -88,7 +88,7 @@ const coursesData =
   
       
        {
-        id: 9,
+        id: 7,
         title: "Transformation CSS",
         category: "Cours",
         icon: "ph-book-open",
