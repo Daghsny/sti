@@ -29,6 +29,19 @@ const coursesData =
         thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-tH4_jZqtjJHCkR_0vjg0gMqoQcOcGdarRV7cyQ5Ag&s=10"
     },
      {
+        id: 10,
+        title: "TP BD Part 02",
+        category: "TP",
+        icon: "ph-code",
+        colorClass: "card-green",
+        rating: "TP",
+        students: "6,726 students",
+        type: "TP",
+        dateAdded: "2026-12-04",
+        pdfUrl: "https://daghsny.github.io/sti/assets/TD/SQL_LDD_LMDPart02.pdf",
+        thumbnail: "https://www.dimo-crm.fr/wp-content/uploads/logiciel-gestion-base-donnees-clients.jpg"
+    },
+     {
         id: 5,
         title: "TP BD",
         category: "TP",
