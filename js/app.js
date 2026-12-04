@@ -1,5 +1,6 @@
 const coursesData = 
-[// ******** DISCORD  ********
+[
+     // ******** DISCORD  ********
      {
         id: 1,
         title: "Discord",
