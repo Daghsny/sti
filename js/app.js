@@ -91,6 +91,20 @@ const coursesData =
         pdfUrl: "https://daghsny.github.io/sti/transformation.html",
         thumbnail: "https://miro.medium.com/v2/1*_6MfwckxNfQTca9SiG8MdQ.png"
     },
+ // ******** CORSES/ evenements  ******** 
+      {
+        id: 5,
+        title: "Evenements HTML",
+        category: "Cours",
+        icon: "ph-book-open",
+        colorClass: "card-orange",
+        rating: "Cours",
+        students: "6,726 students",
+        type: "Course",
+        dateAdded: "2026-04-15",
+        pdfUrl: "https://daghsny.github.io/sti/evennements.html",
+        thumbnail: "https://cdn.vectorstock.com/i/1000v/04/26/clicking-computer-mouse-icon-vector-46580426.jpg"
+    },
 
    
              // ******** ANNEXES  ********  
