@@ -528,7 +528,7 @@ function renderContentDetail(id) {
         <div class="detail-actions" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
             <button class="ho-btn-primary" onclick="window.open('${course.pdfUrl}', '_blank')" style="min-width: 180px;">
                 <i class="ph-bold ph-file-text"></i>
-                <span>Lire ${course.type === 'Quiz' ? 'Quiz' : '  PDF'}</span>
+                <span>Lire ${course.type === 'Quiz' ? 'Quiz' : '  Document'}</span>
             </button>
             
         </div>
