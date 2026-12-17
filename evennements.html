@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les gestionnaires d'événements HTML</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            color: #24344d;
+        }
+
+        header {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .carte {
+            background-color: white;
+            padding: 18px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 1px solid #cbd8e8;
+        }
+
+        h2 {
+            color: #1754a0;
+            margin-top: 0;
+        }
+
+        code {
+            background-color: #eaf1fa;
+            padding: 3px;
+            border-radius: 3px;
+        }
+
+        pre {
+            background-color: #edf2f8;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+
+        input, select, button {
+            padding: 9px;
+            margin: 5px 0;
+            font-size: 15px;
+        }
+
+        button {
+            background-color: #1766c2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0e478a;
+        }
+
+        .resultat {
+            color: #1766c2;
+            font-weight: bold;
+            min-height: 20px;
+        }
+
+        #zoneSouris {
+            background-color: #dcecff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        footer {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body onload="chargerPage()">
+
+<header>
+  <h1>Les gestionnaires d'événements en HTML</h1><hr>
+
+    <p>Explications et exemples pratiques</p>
+
+    
+
+    
+</header>
+
+<main>
+
+    <section class="carte">
+        <h2>1. onfocus</h2>
+        <p>
+            Se déclenche lorsqu'un élément reçoit le focus,
+            par exemple lorsque l'utilisateur clique dans un champ.
+        </p>
+        <pre>&lt;input type="text" onfocus="this.style.backgroundColor='yellow'"&gt;</pre>
+
+        <input type="text"
+               placeholder="Cliquez dans ce champ"
+               onfocus="this.style.backgroundColor='yellow'">
+
+        <p>Essayez de cliquer dans le champ.</p>
+    </section>
+
+    <section class="carte">
+        <h2>2. onblur</h2>
+        <p>
+            Se déclenche lorsque l'élément perd le focus,
+            par exemple lorsque l'utilisateur clique ailleurs.
+        </p>
+        <pre>&lt;input type="text" onblur="this.style.backgroundColor='lightgray'"&gt;</pre>
+
+        <input type="text"
+               placeholder="Cliquez ici puis ailleurs"
+               onblur="this.style.backgroundColor='lightgray'">
+    </section>
+
+    <section class="carte">
+        <h2>3. onclick</h2>
+        <p>Se déclenche lorsque l'utilisateur clique sur un élément.</p>
+        <pre>&lt;button onclick="afficherMessage()"&gt;Cliquez-moi&lt;/button&gt;</pre>
+
+        <button onclick="afficherMessage()">Cliquez-moi</button>
+        <p id="messageClic" class="resultat"></p>
+    </section>
+
+    <section class="carte">
+        <h2>4. oninput</h2>
+        <p>
+            Se déclenche à chaque modification de la valeur
+            d'un champ pendant la saisie.
+        </p>
+        <pre>&lt;input type="text" oninput="afficherTexte()"&gt;</pre>
+
+        <input type="text" id="texteSaisi"
+               placeholder="Tapez quelque chose"
+               oninput="afficherTexte()">
+
+        <p>Texte saisi : <span id="resultatTexte"></span></p>
+    </section>
+
+    <section class="carte">
+        <h2>5. onchange</h2>
+        <p>
+            Se déclenche lorsque la valeur d'un élément change
+            et que la modification est validée.
+            Pour un champ texte, cela se produit généralement
+            lorsqu'on quitte le champ après une modification.
+        </p>
+        <pre>&lt;select onchange="afficherPays()"&gt;</pre>
+
+        <select id="pays" onchange="afficherPays()">
+            <option value="">Choisissez un pays</option>
+            <option value="Tunisie">Tunisie</option>
+            <option value="France">France</option>
+            <option value="Canada">Canada</option>
+        </select>
+
+        <p id="resultatPays" class="resultat"></p>
+    </section>
+
+    <section class="carte">
+        <h2>6. onload</h2>
+        <p>
+            Se déclenche lorsque le chargement de la page et
+            de ses ressources est terminé.
+        </p>
+        <pre>&lt;body onload="chargerPage()"&gt;</pre>
+
+        <p id="messageChargement" class="resultat"></p>
+    </section>
+
+    <section class="carte">
+        <h2>7. onkeydown</h2>
+        <p>
+            Se déclenche lorsqu'une touche du clavier est enfoncée.
+        </p>
+        <pre>&lt;input onkeydown="afficherTouche(event)"&gt;</pre>
+
+        <input type="text"
+               placeholder="Appuyez sur une touche"
+               onkeydown="afficherTouche(event)">
+
+        <p id="toucheEnfoncee" class="resultat"></p>
+    </section>
+
+    <section class="carte">
+        <h2>8. onkeyup</h2>
+        <p>
+            Se déclenche lorsque l'utilisateur relâche une touche.
+        </p>
+        <pre>&lt;input onkeyup="afficherRelachement(event)"&gt;</pre>
+
+        <input type="text"
+               placeholder="Tapez puis relâchez une touche"
+               onkeyup="afficherRelachement(event)">
+
+        <p id="toucheRelachee" class="resultat"></p>
+    </section>
+
+    <section class="carte">
+        <h2>9. onmouseover</h2>
+        <p>
+            Se déclenche lorsque le pointeur de la souris
+            entre sur un élément.
+        </p>
+        <pre>&lt;div onmouseover="changerCouleur()"&gt;</pre>
+
+        <div id="zoneSouris"
+             onmouseover="changerCouleur()"
+             onmouseout="retablirCouleur()">
+            Survolez cette zone avec la souris.
+        </div>
+    </section>
+
+    <section class="carte">
+        <h2>10. onmouseout</h2>
+        <p>
+            Se déclenche lorsque le pointeur de la souris
+            quitte un élément.
+        </p>
+        <pre>&lt;div onmouseout="retablirCouleur()"&gt;</pre>
+
+        <p>
+            Déplacez la souris hors de la zone précédente :
+            sa couleur initiale sera rétablie.
+        </p>
+    </section>
+
+    <section class="carte">
+        <h2>11. onplay</h2>
+        <p>
+            Se déclenche lorsqu'un média commence ou reprend sa lecture.
+        </p>
+        <pre>&lt;video controls onplay="lectureDemarree()"&gt;</pre>
+
+        <video controls width="100%"
+               onplay="lectureDemarree()"
+               onpause="lectureSuspendue()">
+            <source
+                src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                type="video/mp4">
+            Votre navigateur ne prend pas en charge la vidéo.
+        </video>
+
+        <p id="etatVideo" class="resultat">
+            En attente de lecture...
+        </p>
+    </section>
+
+    <section class="carte">
+        <h2>12. onpause</h2>
+        <p>
+            Se déclenche lorsqu'un média est mis en pause.
+        </p>
+        <pre>&lt;video controls onpause="lectureSuspendue()"&gt;</pre>
+
+        <p>
+            Utilisez le bouton Lecture/Pause du lecteur vidéo
+            ci-dessus pour tester cet événement.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>4SI</p>
+</footer>
+
+<script>
+    function chargerPage() {
+        document.getElementById("messageChargement").textContent =
+            "La page est chargée !";
+    }
+
+    function afficherMessage() {
+        document.getElementById("messageClic").textContent =
+            "Vous avez cliqué sur le bouton !";
+    }
+
+    function afficherTexte() {
+        let texte = document.getElementById("texteSaisi").value;
+
+        document.getElementById("resultatTexte").textContent = texte;
+    }
+
+    function afficherPays() {
+        let pays = document.getElementById("pays").value;
+
+        document.getElementById("resultatPays").textContent =
+            pays === "" ? "" : "Vous avez choisi : " + pays;
+    }
+
+    function afficherTouche(event) {
+        document.getElementById("toucheEnfoncee").textContent =
+            "Touche enfoncée : " + event.key;
+    }
+
+    function afficherRelachement(event) {
+        document.getElementById("toucheRelachee").textContent =
+            "Touche relâchée : " + event.key;
+    }
+
+    function changerCouleur() {
+        document.getElementById("zoneSouris").style.backgroundColor =
+            "orange";
+    }
+
+    function retablirCouleur() {
+        document.getElementById("zoneSouris").style.backgroundColor =
+            "#dcecff";
+    }
+
+    function lectureDemarree() {
+        document.getElementById("etatVideo").textContent =
+            "La vidéo est en cours de lecture.";
+    }
+
+    function lectureSuspendue() {
+        document.getElementById("etatVideo").textContent =
+            "La vidéo est en pause.";
+    }
+</script>
+
+</body>
+</html>
